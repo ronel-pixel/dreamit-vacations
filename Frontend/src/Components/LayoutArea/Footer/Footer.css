@@ -1,0 +1,34 @@
+.Footer {
+    width: 100%;
+    margin-top: 20px;
+    padding: 8px 16px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.Footer nav {
+    display: flex;
+    gap: 6px;
+}
+
+.Footer a {
+    padding: 2px 6px;
+    font-size: 0.74rem;
+    border-radius: 8px;
+    border: 1px solid rgba(253, 253, 253, 0.32);
+    background: transparent;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.Footer a:hover {
+    border-color: #00CED1;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 12px rgba(0, 206, 209, 0.18);
+}

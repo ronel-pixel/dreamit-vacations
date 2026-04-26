@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap");
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+    margin: 0;
+    min-height: 100%;
+    color: #FDFDFD;
+    font-family: "Inter", "Montserrat", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+    line-height: 1.7;
+    font-weight: 300;
+    background: linear-gradient(160deg, #004d40 0%, #006064 72%);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.11;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cpath d='M24 186c26-30 61-48 97-52M14 150c36-40 86-64 140-70M66 202c20-24 46-38 72-42' stroke='%23b2dfdb' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"),
+        radial-gradient(circle at 70% 36%, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+    background-size: 320px 320px, 26px 26px;
+}
+
+a { color: inherit; }
+
+h1, h2, h3 {
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(24px) scale(0.985);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+[data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.RouteTransition {
+    animation: page-fluid 0.46s ease;
+    transform-origin: center bottom;
+}
+
+@keyframes page-fluid {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

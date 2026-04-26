@@ -1,0 +1,359 @@
+{
+  "info": {
+    "_postman_id": "408c16be-ebed-408c-99f1-89647d05c20c",
+    "name": "projet-3-collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51856908",
+    "_collection_link": "https://go.postman.co/collection/51856908-408c16be-ebed-408c-99f1-89647d05c20c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "vacationsRoutes",
+      "item": [
+        {
+          "name": "post /api/vacations",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjczNzExMjExLTI1NTgtNGFhNC1iM2U2LTQ1YWU1ZTRlYTQxYSIsImVtYWlsIjoiVXNlckBhZG1pbi5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzcxODMzNjcsImV4cCI6MTc3NzIxMjE2N30.hAQo2uOTnruakw_rajf2-ZxABbs-n4PyXe24_pDztsc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "destination",
+                  "value": "Rome",
+                  "type": "text",
+                  "uuid": "81dc5572-705b-4ef7-98ac-184f29440ea3"
+                },
+                {
+                  "key": "description",
+                  "value": "Ethnical trip through the Roman steerts",
+                  "type": "text",
+                  "uuid": "0ae0944c-10fb-4011-9ab4-61ace08ea959"
+                },
+                {
+                  "key": "startDate",
+                  "value": "2026-06-11",
+                  "type": "text",
+                  "uuid": "c43a7060-7485-4abc-b50e-b762a4d4038a"
+                },
+                {
+                  "key": "endDate",
+                  "value": "2026-06-13",
+                  "type": "text",
+                  "uuid": "12b9c915-2433-48cf-bc80-028436e02c77"
+                },
+                {
+                  "key": "price",
+                  "value": "2600",
+                  "type": "text",
+                  "uuid": "246347af-726e-4494-a7db-c78ff7e3a3e1"
+                },
+                {
+                  "key": "bookingUrl",
+                  "value": "http://localhost:4000/api/not-found",
+                  "type": "text",
+                  "uuid": "dfa8ebb4-3b72-40eb-913c-0c43ffefd4e9"
+                },
+                {
+                  "key": "category",
+                  "value": "short trip",
+                  "type": "text",
+                  "uuid": "ff8c765f-640f-47a2-8cec-4b69826ebbc1"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "0c9a4bb2-6325-429f-afd0-a316bc44a1c8",
+                  "src": "postman-cloud:///1f138b76-ff7a-4fb0-918f-8cece9372fbe"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:4000/api/vacations",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "vacations"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/api/vacations",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjczNzExMjExLTI1NTgtNGFhNC1iM2U2LTQ1YWU1ZTRlYTQxYSIsImVtYWlsIjoiVXNlckBhZG1pbi5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzcxODMzNjcsImV4cCI6MTc3NzIxMjE2N30.hAQo2uOTnruakw_rajf2-ZxABbs-n4PyXe24_pDztsc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4000/api/vacations",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "vacations"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/api/vacations/13",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjczNzExMjExLTI1NTgtNGFhNC1iM2U2LTQ1YWU1ZTRlYTQxYSIsImVtYWlsIjoiVXNlckBhZG1pbi5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzcxODMzNjcsImV4cCI6MTc3NzIxMjE2N30.hAQo2uOTnruakw_rajf2-ZxABbs-n4PyXe24_pDztsc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "startDate",
+                  "value": "2026-06-12",
+                  "type": "text",
+                  "uuid": "ff6f08b9-1ed6-4cda-b043-2318fb31790a"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:4000/api/vacations/13",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "vacations",
+                "13"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/api/vacations/13/likes",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjczNzExMjExLTI1NTgtNGFhNC1iM2U2LTQ1YWU1ZTRlYTQxYSIsImVtYWlsIjoiVXNlckBhZG1pbi5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzcxODMzNjcsImV4cCI6MTc3NzIxMjE2N30.hAQo2uOTnruakw_rajf2-ZxABbs-n4PyXe24_pDztsc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "startDate",
+                  "value": "2026-06-12",
+                  "type": "text",
+                  "uuid": "ff6f08b9-1ed6-4cda-b043-2318fb31790a"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:4000/api/vacations/13/likes",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "vacations",
+                "13",
+                "likes"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/api/vacations/13/likes",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjczNzExMjExLTI1NTgtNGFhNC1iM2U2LTQ1YWU1ZTRlYTQxYSIsImVtYWlsIjoiVXNlckBhZG1pbi5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzcxODMzNjcsImV4cCI6MTc3NzIxMjE2N30.hAQo2uOTnruakw_rajf2-ZxABbs-n4PyXe24_pDztsc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "startDate",
+                  "value": "2026-06-12",
+                  "type": "text",
+                  "uuid": "ff6f08b9-1ed6-4cda-b043-2318fb31790a"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:4000/api/vacations/13/likes",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "vacations",
+                "13",
+                "likes"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/api/vacations-reports/likes",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjczNzExMjExLTI1NTgtNGFhNC1iM2U2LTQ1YWU1ZTRlYTQxYSIsImVtYWlsIjoiVXNlckBhZG1pbi5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzcxODMzNjcsImV4cCI6MTc3NzIxMjE2N30.hAQo2uOTnruakw_rajf2-ZxABbs-n4PyXe24_pDztsc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4000/api/vacations-reports/likes",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "vacations-reports",
+                "likes"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "usersRoutes",
+      "item": [
+        {
+          "name": "/api/auth/register",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"firstName\": \"Ron\",\r\n  \"lastName\": \"Weasley\",\r\n  \"email\": \"user@example.com\",\r\n  \"password\": \"1234\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "/api/auth/login",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"email\": \"user@example.com\", \"password\": \"1234\" }\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

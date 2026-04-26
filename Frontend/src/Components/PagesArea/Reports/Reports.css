@@ -1,0 +1,32 @@
+.Reports {
+    display: grid;
+    gap: 14px;
+    padding: 18px;
+    border-radius: 16px;
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+}
+
+.Reports header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.Reports button {
+    border: 1px solid rgba(255, 214, 213, 0.35);
+    padding: 8px 14px;
+    border-radius: 999px;
+    color: #FDFDFD;
+    background: transparent;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.Reports button:hover {
+    border-color: #00CED1;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 12px rgba(0, 206, 209, 0.18);
+}

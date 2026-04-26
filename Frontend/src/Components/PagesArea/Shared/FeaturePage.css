@@ -1,0 +1,21 @@
+.FeaturePage {
+    max-width: 920px;
+    margin: 30px auto;
+    padding: 28px;
+    border-radius: 16px;
+    color: #FDFDFD;
+    font-weight: 300;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 12px 26px rgba(0, 22, 24, 0.22);
+}
+
+.FeaturePage h2 {
+    margin: 0 0 10px;
+}
+
+.FeaturePage p {
+    margin: 0;
+    opacity: 0.85;
+}

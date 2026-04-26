@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap");
+
+.VacationDetails {
+    min-height: calc(100vh - 90px);
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    font-family: "Montserrat", sans-serif;
+}
+
+.VacationDetails .overlay {
+    width: min(760px, 92vw);
+    padding: 34px;
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(15px);
+}
+
+.VacationDetails h2 {
+    margin: 0 0 12px;
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.VacationDetails p {
+    margin: 0 0 10px;
+    line-height: 1.6;
+}
+
+.VacationDetails button,
+.VacationDetails .book-link {
+    margin-top: 8px;
+    display: inline-block;
+    text-decoration: none;
+    border: 1px solid rgba(255, 214, 213, 0.35);
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: #FDFDFD;
+    background: transparent;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.VacationDetails button:hover,
+.VacationDetails .book-link:hover {
+    border-color: #00CED1;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 12px rgba(0, 206, 209, 0.18);
+}
+
+.VacationDetails .book-link {
+    margin-right: 10px;
+}

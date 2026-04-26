@@ -1,0 +1,30 @@
+.OceanState {
+    max-width: 620px;
+    margin: 40px auto;
+    padding: 28px;
+    text-align: center;
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 14px;
+}
+
+.OceanState h2 {
+    margin: 0 0 10px;
+    font-size: 1.3rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.OceanState p {
+    margin: 0 0 16px;
+}
+
+.OceanState a {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(253, 253, 253, 0.4);
+    background: transparent;
+    text-decoration: none;
+}

@@ -1,0 +1,94 @@
+.Header {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 18px;
+    border-radius: 0;
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.Header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+.Header a,
+.Header button,
+.Header .logo {
+    padding: 4px 8px;
+    color: #FDFDFD;
+    font: inherit;
+    font-size: 0.76rem;
+    border-radius: 8px;
+    border: 1px solid rgba(253, 253, 253, 0.4);
+    text-decoration: none;
+    background: transparent;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.Header a:hover,
+.Header button:hover,
+.Header .logo:hover {
+    border-color: #00CED1;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 12px rgba(0, 206, 209, 0.18);
+}
+
+.Header a.active {
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.Header .logo {
+    font-size: 0.94rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.Header .meta {
+    text-align: right;
+    display: grid;
+    gap: 2px;
+}
+
+.Header .meta span {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+}
+
+.Header .meta small {
+    font-size: 0.68rem;
+    opacity: 0.9;
+}
+
+.Header .menu-toggle {
+    display: none;
+}
+
+@media (max-width: 860px) {
+    .Header {
+        grid-template-columns: auto auto 1fr;
+        grid-template-areas: "logo toggle meta" "nav nav nav";
+    }
+    .Header .logo { grid-area: logo; }
+    .Header .menu-toggle {
+        grid-area: toggle;
+        display: block;
+        justify-self: start;
+    }
+    .Header .meta { grid-area: meta; }
+    .Header nav {
+        grid-area: nav;
+        display: none;
+        justify-content: flex-start;
+        margin-top: 6px;
+    }
+    .Header nav.open { display: flex; }
+}

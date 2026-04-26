@@ -1,0 +1,47 @@
+.AuthForm {
+    width: min(420px, 92vw);
+    margin: 28px auto;
+    padding: 24px;
+    display: grid;
+    gap: 16px;
+    border-radius: 14px;
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 16px 30px rgba(0, 22, 24, 0.24);
+}
+
+.AuthForm h2 {
+    margin: 0 0 4px;
+    color: #FDFDFD;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.AuthForm input,
+.AuthForm button {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 1rem;
+}
+
+.AuthForm button {
+    color: #FDFDFD;
+    cursor: pointer;
+    border: 1px solid rgba(255, 214, 213, 0.33);
+    background: transparent;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.AuthForm button:hover {
+    border-color: #00CED1;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 12px rgba(0, 206, 209, 0.18);
+}
+
+.AuthForm input {
+    color: #FDFDFD;
+    background: rgba(255, 255, 255, 0.07);
+}
