@@ -1,52 +1,59 @@
-# Vacation Management Platform
+# Dreamit | Full-stack vacation management platform
 
-Full-stack vacation management system with:
+A full-stack application for discovering and managing vacations, with authenticated user features, an administrative dashboard and AI-assisted recommendations. The frontend, REST API and MySQL database are organized as separate services using Docker Compose.
 
-- **Frontend:** React + Vite
-- **Backend:** Node.js + TypeScript + Express
-- **Database:** MySQL 8.0
-- **Orchestration:** Docker Compose
+## Engineering highlights
 
-## Project Structure
+- React and TypeScript frontend backed by a Node.js/Express REST API.
+- User authentication and role-based authorization for administrative operations.
+- Vacation CRUD, image uploads, likes and reporting with CSV export.
+- AI recommendations and a chat interface backed by dedicated API services.
+- MySQL schema initialization and multi-container local deployment.
 
-- `Frontend/` - React client application
-- `Backend/` - REST API server
-- `Database/vacation_db.sql` - MySQL initialization script
-- `docker-compose.yml` - Production-ready multi-service setup
+## Technology stack
 
-## How To Run
+| Layer | Technologies |
+| --- | --- |
+| Frontend | React, TypeScript, Vite, React Router, Recharts |
+| Backend | Node.js, Express, TypeScript, JWT, Joi, Multer |
+| Database | MySQL 8 |
+| AI integration | OpenAI |
+| Infrastructure | Docker, Docker Compose |
 
-### Prerequisites
+## Architecture
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and running
-
-### Clean rebuild from scratch
-
-From the project root, run:
-
-```bash
-docker compose down -v --remove-orphans; docker builder prune -af; docker compose up -d --build --force-recreate
+```mermaid
+flowchart LR
+    UI[React frontend] -->|REST API| API[Express backend]
+    API --> DB[(MySQL)]
+    API --> AI[OpenAI API]
 ```
 
-This command builds and starts:
+## Repository structure
 
-- `db` as internal Docker service `db:3306` (MySQL 8.0)
-- `backend` on `http://localhost:4000`
-- `frontend` on `http://localhost:5173`
+- `Frontend/` — routes, UI, API services and protected/admin screens.
+- `Backend/` — controllers, services, models, middleware and data access.
+- `Database/vacation_db.sql` — database initialization.
+- `docker-compose.yml` — multi-service configuration.
 
-### Stop all services
+## Getting started
+
+Prerequisite: Docker with Docker Compose. Review configuration and supply your own development credentials and API keys where required.
+
+From the repository root:
+
+```bash
+docker compose up -d --build
+```
+
+- Frontend: http://localhost:5173
+- Backend: http://localhost:4000
+- MySQL: internal service `db:3306`
+
+MySQL initializes from the SQL script on first startup. To stop the application without deleting data:
 
 ```bash
 docker compose down
 ```
 
-To also remove the database volume:
-
-```bash
-docker compose down -v
-```
-
-## Notes
-
-- On first startup, MySQL initializes automatically from `Database/vacation_db.sql`.
-- The backend is configured for Docker networking and connects to the database host `db`.
+Only if you intentionally want to reset the local database, use `docker compose down -v` (deletes Compose-managed volumes and their stored data). Do not commit credentials or use production secrets for local testing.
