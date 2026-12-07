@@ -4,11 +4,14 @@ import { appConfig } from "./app-config";
 class Dal {
 
     private readonly options: PoolOptions = {
-        host: process.env.DB_HOST || "db",
+        host: appConfig.mysqlHost || "db",
         user: appConfig.mysqlUser,
         password: appConfig.mysqlPassword,
         database: appConfig.mysqlDatabase,
-        port: appConfig.mysqlPort
+        port: appConfig.mysqlPort,
+        ssl: process.env.MYSQL_VERIFY_TLS === "true"
+            ? { rejectUnauthorized: true, verifyIdentity: true }
+            : undefined
     };
 
     private readonly connection = mysql2.createPool(this.options);
