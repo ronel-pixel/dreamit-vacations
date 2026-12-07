@@ -2,7 +2,7 @@ import OpenAI from "openai";
 import { appConfig } from "../2-utils/app-config";
 import { ValidationError } from "../3-models/client-errors";
 
-const openai = new OpenAI({ apiKey: appConfig.openAiApiKey });
+const demoMode = process.env.DEMO_MODE === "true";
 
 /**
  * Generates a short travel itinerary recommendation for a destination.
@@ -14,10 +14,15 @@ async function getRecommendation(destination: string): Promise<string> {
         throw new ValidationError("Destination is required.");
     }
 
+    if (demoMode) {
+        return "Sample itinerary: visit a local market, explore a museum, and set aside a budget for public transit.";
+    }
+
     if (!appConfig.openAiApiKey) {
         throw new ValidationError("OPENAI_API_KEY is missing in environment configuration.");
     }
 
+    const openai = new OpenAI({ apiKey: appConfig.openAiApiKey });
     const completion = await openai.chat.completions.create({
         model: "gpt-4o-mini",
         messages: [
@@ -47,8 +52,9 @@ async function getRecommendation(destination: string): Promise<string> {
  * @returns Intent key identifying which SQL query to run.
  */
 async function interpretIntent(question: string): Promise<"active_count" | "total_likes" | "top_liked" | "unknown"> {
-    if (!appConfig.openAiApiKey) return "unknown";
+    if (demoMode || !appConfig.openAiApiKey) return "unknown";
 
+    const openai = new OpenAI({ apiKey: appConfig.openAiApiKey });
     const completion = await openai.chat.completions.create({
         model: "gpt-4o-mini",
         messages: [
