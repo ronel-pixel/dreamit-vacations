@@ -1,3 +1,4 @@
+import { appConfig } from "../../../Utils/AppConfig";
 import { FormEvent, useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { VacationModel } from "../../../Models/VacationModel";
@@ -43,7 +44,7 @@ export function EditVacation() {
     return (
         <form className="AuthForm VacationForm" onSubmit={submit}>
             <h2>Edit Vacation</h2>
-            {!!vacation.imageName && <img src={`http://localhost:4000/assets/images/${vacation.imageName}`} alt={vacation.destination ?? "Vacation"} />}
+            {!!vacation.imageName && <img src={appConfig.vacationImageUrl(vacation.imageName)} alt={vacation.destination ?? "Vacation"} />}
             <input required value={vacation.destination ?? ""} placeholder="Destination" onChange={e => setVacation({ ...vacation, destination: e.target.value })} />
             <textarea required value={vacation.description ?? ""} placeholder="Description" onChange={e => setVacation({ ...vacation, description: e.target.value })} />
             <input required type="date" value={vacation.startDate?.slice(0, 10) ?? ""} onChange={e => setVacation({ ...vacation, startDate: e.target.value })} />
