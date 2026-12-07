@@ -1,5 +1,10 @@
 class AppConfig {
-    public readonly serverUrl = "http://localhost:4000/api";
+    public readonly serverUrl = (import.meta.env.VITE_API_BASE_URL || "http://localhost:4000/api").replace(/\/$/, "");
+
+    public vacationImageUrl(imageName: string): string {
+        if (/^https?:\/\//i.test(imageName)) return imageName;
+        return `${this.serverUrl}/images/${encodeURIComponent(imageName)}`;
+    }
     public readonly registerUrl = `${this.serverUrl}/auth/register`;
     public readonly loginUrl = `${this.serverUrl}/auth/login`;
     public readonly vacationsUrl = `${this.serverUrl}/vacations`;
