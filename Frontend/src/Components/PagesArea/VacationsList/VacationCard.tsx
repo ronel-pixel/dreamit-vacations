@@ -1,3 +1,4 @@
+import { appConfig } from "../../../Utils/AppConfig";
 import { MouseEvent } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { VacationModel } from "../../../Models/VacationModel";
@@ -13,11 +14,7 @@ type VacationCardProps = {
 export function VacationCard({ vacation, onToggleLike, onDelete }: VacationCardProps) {
     const navigate = useNavigate();
     const isAdmin = authService.getUser()?.role === "admin";
-    const imageUrl = !vacation.imageName
-        ? ""
-        : vacation.imageName.startsWith("http")
-            ? vacation.imageName
-            : `http://localhost:4000/assets/images/${vacation.imageName}`;
+    const imageUrl = vacation.imageName ? appConfig.vacationImageUrl(vacation.imageName) : "";
     function openDetails() { navigate(`/vacations/${vacation.id}`); }
     function stop(event: MouseEvent) { event.stopPropagation(); }
     return (
